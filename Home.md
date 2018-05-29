@@ -1,6 +1,11 @@
-# Willkommen im Wiki von CupCake
+# Willkommen im Wiki für das Projekt CupCake
+
+Nachfolgend die Dokumentation für die Softwareentwicklung.
+
 
 ### [Lastenheft](https://github.com/FHEAI2017SWT/cupcake/wiki/Lastenheft)
+
+### [eER Model](https://github.com/FHEAI2017SWT/cupcake/wiki/eER-Model)
 
 ### [Akteure](https://github.com/FHEAI2017SWT/cupcake/wiki/Akteure)
 
