@@ -7,6 +7,8 @@ Nachfolgend die Dokumentation für die Softwareentwicklung.
 
 ### [eER Model](https://github.com/FHEAI2017SWT/cupcake/wiki/eER-Model)
 
-### [Akteure](https://github.com/FHEAI2017SWT/cupcake/wiki/Akteure)
+### [Kontextabgrenzung](https://github.com/FHEAI2017SWT/cupcake/wiki/Kontextabgrenzung)
+
+* ### [Akteure](https://github.com/FHEAI2017SWT/cupcake/wiki/Akteure)
 
 ![Cupcake](http://pink-ribbon-cupcakes.de/wp-content/uploads/2017/02/Pink-Ribbon-Cupcake-6.jpg)
