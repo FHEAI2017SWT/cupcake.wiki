@@ -1,0 +1,1 @@
+![](https://github.com/FHEAI2017SWT/cupcake/blob/master/UCD-JK-Cupcake-Verfeinerung-Anmelden-Registrieren.PNG)
