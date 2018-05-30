@@ -13,6 +13,6 @@ Nachfolgend die Dokumentation für die Softwareentwicklung.
 
 * ### [Use-Case-Diagramm](https://github.com/FHEAI2017SWT/cupcake/wiki/Use-Case-Diagramm)
 
-###* ### [Anmelden/Registrieren](https://github.com/FHEAI2017SWT/cupcake/wiki/Verfeinerung-Anmelden-Registrieren)
+   * ### [Anmelden/Registrieren](https://github.com/FHEAI2017SWT/cupcake/wiki/Verfeinerung-Anmelden-Registrieren)
 
 ![Cupcake](http://pink-ribbon-cupcakes.de/wp-content/uploads/2017/02/Pink-Ribbon-Cupcake-6.jpg)
