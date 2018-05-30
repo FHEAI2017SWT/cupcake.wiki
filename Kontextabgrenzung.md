@@ -1,1 +1,1 @@
-Hier kommt die Grafik rein
+![](https://github.com/FHEAI2017SWT/cupcake/blob/master/Kontext_Systemgrenze-JK-Cupcake.PNG)
