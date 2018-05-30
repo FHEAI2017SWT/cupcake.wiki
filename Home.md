@@ -11,4 +11,6 @@ Nachfolgend die Dokumentation für die Softwareentwicklung.
 
 * ### [Akteure](https://github.com/FHEAI2017SWT/cupcake/wiki/Akteure)
 
+* ### [https://github.com/FHEAI2017SWT/cupcake/wiki/Use-Case-Diagramm](Use-Case-Diagramm)
+
 ![Cupcake](http://pink-ribbon-cupcakes.de/wp-content/uploads/2017/02/Pink-Ribbon-Cupcake-6.jpg)
