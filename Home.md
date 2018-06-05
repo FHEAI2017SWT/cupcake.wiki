@@ -15,5 +15,4 @@ Nachfolgend die Dokumentation für die Softwareentwicklung.
 
    * ### [Anmelden/Registrieren](https://github.com/FHEAI2017SWT/cupcake/wiki/Verfeinerung-Anmelden-Registrieren)
 
-Ist doch eh nur Spaß! (Torsten Unger 05.06.2018)
-![Cupcake](http://pink-ribbon-cupcakes.de/wp-content/uploads/2017/02/Pink-Ribbon-Cupcake-6.jpg)
+
