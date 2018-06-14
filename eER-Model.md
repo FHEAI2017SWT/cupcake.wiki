@@ -1,1 +1,1 @@
-[eERM Cupcake](https://github.com/FHEAI2017SWT/cupcake/blob/master/eER_Cupcake.pdf)
+![eERM Cupcake](https://github.com/FHEAI2017SWT/cupcake/blob/master/eER_Cupcake.pdf)
