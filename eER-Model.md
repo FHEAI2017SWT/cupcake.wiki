@@ -1,1 +1,1 @@
-Hier kommt die Grafik rein
+![eERM Cupcake](https://github.com/FHEAI2017SWT/cupcake/blob/master/eER%20Cupcake.pdf)
