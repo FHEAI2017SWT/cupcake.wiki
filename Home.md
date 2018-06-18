@@ -7,6 +7,8 @@ Nachfolgend die Dokumentation für die Softwareentwicklung.
 
 ### [eER Model](https://github.com/FHEAI2017SWT/cupcake/wiki/eER-Model)
 
+* ### [Einfaches relationales Modell](https://github.com/FHEAI2017SWT/cupcake/wiki/erM)
+
 ### [Kontextabgrenzung](https://github.com/FHEAI2017SWT/cupcake/wiki/Kontextabgrenzung)
 
 * ### [Akteure](https://github.com/FHEAI2017SWT/cupcake/wiki/Akteure)
