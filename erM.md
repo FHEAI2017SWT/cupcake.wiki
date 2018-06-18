@@ -1,4 +1,4 @@
-
+![Einfaches Relationales Modell](https://github.com/FHEAI2017SWT/cupcake/blob/master/relationales_Modell.png)
 
 
 
